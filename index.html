@@ -265,7 +265,7 @@ footer .flinks{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margi
     <div class="chip c5">✦</div><div class="chip c6">📷</div>
   </div>
   <div class="myname">أبو بكر الدعاسي</div>
-  <div class="mydesc" data-i18n="desc">مصمم جرافيك وموشن جرافيك ومطور مواقع إلكترونية</div>
+  <div class="mydesc" data-i18n="desc">مصمم جرافيك وموشن جرافيك، مبرمج وصانع تطبيقات ومواقع</div>
   <div class="blueline"></div>
 </section>
 
@@ -358,6 +358,7 @@ footer .flinks{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margi
 <div class="marquee" aria-hidden="true"><div class="track" id="strip2"></div></div>
 
 <section id="apps" class="reveal">
+  <div class="apps-role">مبرمج وصانع تطبيقات</div>
   <div class="sec-head"><h2><span class="bar"></span>تطبيقاتي <span class="hl">القادمة</span></h2>
   <p>تطبيقان من صنعي — حمّلهما الآن من المتصفح، وقريبًا على المتاجر</p></div>
   <div class="apps-grid">
@@ -433,7 +434,7 @@ document.getElementById('burger').onclick=()=>menu.classList.add('open');
 document.getElementById('menuClose').onclick=()=>menu.classList.remove('open');
 menu.querySelectorAll('a').forEach(a=>a.onclick=()=>menu.classList.remove('open'));
 /* lang */
-let en=false;const I18N={p1:['خل إبداعك','Let your creativity'],p2:['يتكلم.','speak.'],desc:['مصمم جرافيك وموشن جرافيك ومطور مواقع إلكترونية','Graphic & Motion Designer and Web Developer']};
+let en=false;const I18N={p1:['خل إبداعك','Let your creativity'],p2:['يتكلم.','speak.'],desc:['مصمم جرافيك وموشن جرافيك، مبرمج وصانع تطبيقات ومواقع','Graphic & Motion Designer, Programmer and App Maker']};
 document.getElementById('langBtn').onclick=function(){en=!en;document.documentElement.lang=en?'en':'ar';document.documentElement.dir=en?'ltr':'rtl';this.textContent=en?'English':'عربي';
 document.querySelectorAll('[data-i18n]').forEach(el=>el.textContent=I18N[el.dataset.i18n][en?1:0])};
 /* strips */
@@ -660,6 +661,11 @@ topBtn.onclick=()=>scrollTo({top:0,behavior:'smooth'});
   .modal{padding:14px}.modal .mtitle{font-size:.95rem;margin-bottom:9px}
   .modal .x{width:38px;height:38px;font-size:1.05rem}
 }
+</style>
+
+<style id="apps-role-style">
+.apps-role{text-align:center;color:#f6d488;font-weight:900;font-size:1.05rem;margin:2px auto 6px;letter-spacing:.2px;text-shadow:0 2px 14px rgba(232,182,76,.35)}
+@media (max-width:1024px){.apps-role{font-size:.92rem;margin-bottom:4px}}
 </style>
 </body>
 </html>
