@@ -696,6 +696,7 @@ function apply(en){
   collect();
   nodes.forEach(function(x){x.n.nodeValue=en?x.en:x.ar});
   attrs.forEach(function(x){x.el.setAttribute(x.a,en?x.en:x.ar)});
+  document.querySelectorAll('[aria-label]').forEach(function(el){var v=el.getAttribute('aria-label');if(en&&T[v])el.setAttribute('aria-label',T[v]);if(!en){for(var k in T){if(T[k]===v){el.setAttribute('aria-label',k);break}}}});
   document.documentElement.lang=en?'en':'ar';
   document.documentElement.dir=en?'ltr':'rtl';
   document.title=en?'Athar | Abu Bakr Al-Daasi':'أثر | أبو بكر الدعاسي';
