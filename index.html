@@ -434,8 +434,8 @@ const MEDIA={hero:"data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wBDAAUEBA
 document.querySelectorAll('[data-media]').forEach(el=>{el.src=MEDIA[el.dataset.media]});
 /* intro */
 (function(){const words=['مرحبًا','أهلًا بك','Привет'];const el=document.getElementById('introWord');let i=0;
-const t=setInterval(()=>{i++;if(i>=words.length){clearInterval(t);document.getElementById('intro').classList.add('gone');setTimeout(()=>document.getElementById('intro').remove(),700);return}
-el.classList.add('swap');setTimeout(()=>{el.textContent=words[i];el.classList.remove('swap')},280)},850)})();
+const t=setInterval(()=>{i++;if(i>=words.length){clearInterval(t);document.getElementById('intro').classList.add('gone');setTimeout(()=>document.getElementById('intro').remove(),450);return}
+el.classList.add('swap');setTimeout(()=>{el.textContent=words[i];el.classList.remove('swap')},170)},520)})();
 /* menu */
 const menu=document.getElementById('menu');
 document.getElementById('burger').onclick=()=>menu.classList.add('open');
