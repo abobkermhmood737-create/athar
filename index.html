@@ -714,6 +714,29 @@ try{if(localStorage.getItem('athar-lang')==='en')apply(true)}catch(e){}
   var v=document.getElementById('vplayer');if(v)v.preload='none';
 })();
 </script>
+
+<script id="back-button-guard">
+(function(){
+  var ids=['menu','vmodal','imodal'];
+  var els=ids.map(function(id){return document.getElementById(id)}).filter(Boolean);
+  var guard=false,suppress=false;
+  function anyOpen(){return els.some(function(e){return e.classList.contains('open')})}
+  function sync(){
+    if(anyOpen()&&!guard){guard=true;try{history.pushState({atharOverlay:1},'')}catch(e){}}
+    else if(!anyOpen()&&guard){guard=false;suppress=true;history.back()}
+  }
+  var mo=new MutationObserver(sync);
+  els.forEach(function(e){mo.observe(e,{attributes:true,attributeFilter:['class']})});
+  addEventListener('popstate',function(){
+    if(suppress){suppress=false;return}
+    if(anyOpen()){
+      guard=false;
+      els.forEach(function(e){e.classList.remove('open')});
+      var v=document.getElementById('vplayer');if(v)v.pause();
+    }
+  });
+})();
+</script>
 </body>
 </html>
 
