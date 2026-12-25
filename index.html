@@ -475,6 +475,65 @@ const topBtn=document.getElementById('topBtn');
 addEventListener('scroll',()=>topBtn.classList.toggle('show',scrollY>600),{passive:true});
 topBtn.onclick=()=>scrollTo({top:0,behavior:'smooth'});
 </script>
+
+<style id="compact-reference-scale-v2">
+@media (max-width:640px){
+  body{font-size:14px}
+  header{padding:6px 10px}
+  .logo{font-size:1.25rem}
+  .hbtn{padding:4px 11px;font-size:.84rem}
+  .hbtn.burger{width:34px;height:32px;font-size:.95rem;border-radius:10px}
+  #menu a{font-size:1.1rem;padding:7px 18px}
+  .hero,#home{min-height:auto!important;padding-top:56px!important;padding-bottom:10px!important}
+  .phrase .l1,.phrase .l2{font-size:clamp(1.65rem,8.5vw,2.15rem)}
+  .myname{font-size:clamp(1.5rem,7.5vw,1.95rem)}
+  .mydesc{font-size:.86rem}
+  .chip{width:34px;height:34px;border-radius:10px;font-size:.95rem}
+  .blueline{width:96px;margin:11px auto 10px}
+  .marquee{padding:5px 0}.marquee span{font-size:.84rem;padding-inline:8px}
+  section{padding-top:15px!important;padding-bottom:15px!important}
+  .sec-head{padding:0 12px;margin-bottom:6px!important}
+  .sec-head h2{font-size:clamp(1.28rem,5.9vw,1.65rem)}
+  .sec-head p{font-size:.86rem;margin-top:2px}
+  .filters{margin:8px auto 0;padding:3px;gap:2px}
+  .filters button{font-size:.8rem;padding:5px 11px}
+  .slider{--stage-h:min(60vw,248px)!important}
+  .card{width:min(53vw,222px);border-radius:17px}
+  .card .cap{padding:20px 10px 8px}
+  .card .cap b{font-size:.92rem}
+  .card .cap small{font-size:.76rem}
+  .acard{gap:5px;padding:14px}
+  .acard .ic{font-size:1.7rem}.acard b{font-size:1rem}.acard p{font-size:.84rem;line-height:1.5}
+  .play{width:48px;height:48px;font-size:1.15rem}
+  .wide-word{font-size:1.9rem}
+  .athar-word{min-height:140px;font-size:44px}
+  .arrow{width:36px;height:36px;font-size:1.05rem}
+  .dots i{width:7px;height:7px}
+  .about-txt{padding:0 16px;font-size:.92rem;line-height:1.75}
+  .stats{gap:8px;padding:4px 12px}
+  .stat{padding:11px 14px;min-width:88px;border-radius:14px}
+  .stat .num{font-size:1.55rem}
+  .faq{padding:0 12px;gap:7px;margin-top:8px}
+  .faq details{padding:10px 13px;border-radius:12px}
+  .faq summary{font-size:.92rem}
+  .faq p{font-size:.86rem;line-height:1.65}
+  .apps-grid{gap:14px;padding:10px}
+  .app-card{padding:16px 13px 14px;border-radius:19px}
+  .app-icon{width:72px;height:72px;border-radius:18px}
+  .app-card h3{font-size:1.28rem;margin-top:8px}
+  .chips span{padding:3px 11px;font-size:.82rem}
+  .dl{font-size:.92rem;padding:8px 20px}
+  .store{padding:6px 11px;border-radius:11px}
+  .store svg{width:18px;height:18px}.store b{font-size:.86rem}.store small{font-size:.68rem}
+  .contact-box{padding:0 12px}
+  .btn{padding:8px 20px;font-size:.92rem}
+  form input,form textarea{padding:9px 12px;font-size:.9rem;border-radius:11px}
+  form textarea{min-height:72px}
+  footer{padding:16px 12px 60px!important;margin-top:18px;font-size:.84rem}
+  #topBtn{width:40px;height:40px;bottom:14px;inset-inline-end:12px;font-size:1.1rem}
+  .modal .mtitle{font-size:1.05rem}
+}
+</style>
 </body>
 </html>
 
